@@ -63,7 +63,7 @@ LevelUp Learn solves this problem by integrating **gamification techniques into 
 
 ## Author
 
-**Riddhima Utreja,Milind kaithwas**
+**Riddhima Utreja**
 
 ---
 
